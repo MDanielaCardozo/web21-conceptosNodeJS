@@ -1,0 +1,17 @@
+{
+  "name": "conceptosnodejs",
+  "version": "1.0.0",
+  "description": "conceptos de nodeJS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "modules",
+    "argumentos",
+    "comandos"
+  ],
+  "author": "Daniela Cardozo",
+  "type":"commonjs",
+  "license": "ISC"
+}
