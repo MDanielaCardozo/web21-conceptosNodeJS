@@ -12,6 +12,9 @@
     "comandos"
   ],
   "author": "Daniela Cardozo",
-  "type":"commonjs",
-  "license": "ISC"
+  "type": "commonjs",
+  "license": "ISC",
+  "dependencies": {
+    "colors": "^1.4.0"
+  }
 }
